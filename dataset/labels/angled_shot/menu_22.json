@@ -1,0 +1,97 @@
+{
+  "categories": [
+    {
+      "name": "TRÀ SỮA PHA MÁY",
+      "items": [
+        { "name": "Shan Mật Cổ Thụ", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Shan Mật Cam Nướng", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Olong Xanh Nguyên Lá", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Olong Đào Nguyên Lá", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Olong Matcha", "descriptions": [{ "size": null, "price": 55000, "optional": null, "description": null }] },
+        { "name": "Chocobana Kem Cheese", "descriptions": [{ "size": null, "price": 55000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "CÀ PHÊ ĐẶC SẢN",
+      "items": [
+        { "name": "Phê Yên", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Phê Muối", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Khói Đà Lạt", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Bạc Sỉu Trà", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "NƯỚC TRÁI CÂY",
+      "items": [
+        { "name": "Chanh Vàng Nhiệt Đới", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Quýt Hibicus", "descriptions": [{ "size": null, "price": 39000, "optional": null, "description": null }] },
+        { "name": "Cam Xoài", "descriptions": [{ "size": null, "price": 39000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "MATCHA (OAT MILK)",
+      "items": [
+        { "name": "Matcha Latte", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] },
+        { "name": "Matcha Kem Mặn", "descriptions": [{ "size": null, "price": 55000, "optional": null, "description": null }] },
+        { "name": "Matcha Tàu Hũ", "descriptions": [{ "size": null, "price": 55000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "TRÀ KEM PHOMAI MẶN",
+      "items": [
+        { "name": "Nhài Kem", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Shan Mật Kem", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Olong Đào Kem", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Olong Xanh Kem", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "ĐỒ ĂN VẶT",
+      "items": [
+        { "name": "Hướng Dương", "descriptions": [{ "size": null, "price": 15000, "optional": null, "description": null }] },
+        { "name": "Khô Gà Lá Chanh", "descriptions": [{ "size": null, "price": 30000, "optional": null, "description": null }] },
+        { "name": "Khô Heo Cháy Tỏi", "descriptions": [{ "size": null, "price": 30000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "TRÀ TRÁI CÂY Ủ LẠNH",
+      "items": [
+        { "name": "Olong Đào Hibicus", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Olong Cam Đào Xả", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Shan Nhài Quýt", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Shan Nhài Me Đác", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Shan Nho Thanh Nhài", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Shan Nhài Vải", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Shan Vải Thanh Mai", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "COLDBREW (CAFE Ủ LẠNH)",
+      "items": [
+        { "name": "Classic / Coldbrew Truyền Thống", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Thức Tỉnh / Coldbrew Chanh Vàng", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Mơ Màng / Coldbrew Mơ", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] },
+        { "name": "Nhẹ Nhàng / Coldbrew Cam Đào", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "ĐỒ UỐNG KHÁC",
+      "items": [
+        { "name": "Sữa Chua Me", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Khoai Môn Yến Mạch", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] },
+        { "name": "Khoai Môn Dừa Non", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "TOPPING",
+      "items": [
+        { "name": "Thạch Trà", "descriptions": [{ "size": null, "price": 6000, "optional": null, "description": null }] },
+        { "name": "Tàu Hũ", "descriptions": [{ "size": null, "price": 8000, "optional": null, "description": null }] },
+        { "name": "Kem Mặn", "descriptions": [{ "size": null, "price": 10000, "optional": null, "description": null }] },
+        { "name": "Trân Châu Caramel", "descriptions": [{ "size": null, "price": 10000, "optional": null, "description": null }] },
+        { "name": "Trân Châu Shan Tuyết", "descriptions": [{ "size": null, "price": 10000, "optional": null, "description": null }] },
+        { "name": "Hạt Nổ Yến Mạch", "descriptions": [{ "size": null, "price": 12000, "optional": null, "description": null }] }
+      ]
+    }
+  ]
+}

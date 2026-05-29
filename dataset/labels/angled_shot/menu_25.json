@@ -1,0 +1,131 @@
+{
+  "categories": [
+    {
+      "name": "BINGSU",
+      "items": [
+        {
+          "name": "Seor Mango",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Dưa lưới",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Dưa hấu",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Chanh leo",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Đậu đỏ",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Cacao",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Matcha",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Trân châu",
+          "descriptions": [
+            { "size": "S", "price": 34000, "optional": null, "description": null },
+            { "size": "M", "price": 42000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Thạch Dưa lưới",
+          "descriptions": [
+            { "size": "S", "price": 29000, "optional": null, "description": null },
+            { "size": "M", "price": 36000, "optional": null, "description": null },
+            { "size": "L", "price": 46000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Thạch Đào",
+          "descriptions": [
+            { "size": "S", "price": 29000, "optional": null, "description": null },
+            { "size": "M", "price": 36000, "optional": null, "description": null },
+            { "size": "L", "price": 46000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Thạch Đường nâu",
+          "descriptions": [
+            { "size": "S", "price": 29000, "optional": null, "description": null },
+            { "size": "M", "price": 36000, "optional": null, "description": null },
+            { "size": "L", "price": 46000, "optional": null, "description": null }
+          ]
+        },
+        {
+          "name": "Bingsu Thạch Dâu tây",
+          "descriptions": [
+            { "size": "S", "price": 29000, "optional": null, "description": null },
+            { "size": "M", "price": 36000, "optional": null, "description": null },
+            { "size": "L", "price": 46000, "optional": null, "description": null }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ĐỒ ĂN | FOOD",
+      "items": [
+        { "name": "Bánh cá đậu đỏ", "descriptions": [{ "size": null, "price": 15000, "optional": null, "description": null }] },
+        { "name": "Bánh cá su kem, socola, matcha", "descriptions": [{ "size": null, "price": 20000, "optional": null, "description": null }] },
+        { "name": "Bánh cá phô mai", "descriptions": [{ "size": null, "price": 25000, "optional": null, "description": null }] },
+        { "name": "Bánh cá nhân pizza", "descriptions": [{ "size": null, "price": 25000, "optional": null, "description": null }] },
+        { "name": "Mỳ tương đen", "descriptions": [{ "size": null, "price": 29000, "optional": null, "description": null }] },
+        {
+          "name": "Tokbokki",
+          "descriptions": [
+            { "size": "S", "price": 35000, "optional": null, "description": null },
+            { "size": "L", "price": 49000, "optional": null, "description": null }
+          ]
+        },
+        { "name": "Hotdog phô mai", "descriptions": [{ "size": null, "price": 25000, "optional": null, "description": null }] },
+        { "name": "Hotdog xúc xích phô mai", "descriptions": [{ "size": null, "price": 25000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "TOPPING ĐỒ ĂN",
+      "items": [
+        { "name": "Trứng", "descriptions": [{ "size": null, "price": 3000, "optional": null, "description": null }] },
+        { "name": "Phô mai", "descriptions": [{ "size": null, "price": 10000, "optional": null, "description": null }] }
+      ]
+    }
+  ]
+}

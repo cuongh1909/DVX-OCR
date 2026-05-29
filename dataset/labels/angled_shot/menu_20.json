@@ -1,0 +1,65 @@
+{
+  "categories": [
+    {
+      "name": "TOPPING",
+      "items": [
+        { "name": "Thạch đào", "descriptions": [{ "size": null, "price": 8000, "optional": null, "description": null }] },
+        { "name": "Trân châu đen", "descriptions": [{ "size": null, "price": 6000, "optional": null, "description": null }] },
+        { "name": "Trân châu trắng", "descriptions": [{ "size": null, "price": 8000, "optional": null, "description": null }] },
+        { "name": "Kem cheese", "descriptions": [{ "size": null, "price": 10000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "Coffee",
+      "items": [
+        { "name": "Đen đá / nóng", "descriptions": [{ "size": null, "price": 23000, "optional": null, "description": null }] },
+        { "name": "Nâu đá / nóng", "descriptions": [{ "size": null, "price": 28000, "optional": null, "description": null }] },
+        { "name": "Bạc xỉu", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Cafe Muối", "descriptions": [{ "size": null, "price": 39000, "optional": null, "description": null }] },
+        { "name": "Phindi Kem sữa", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Phindi Choco", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "MILK TEA",
+      "items": [
+        { "name": "Hồng trà sữa", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": "Đã bao gồm trân châu đen" }] },
+        { "name": "Trà sữa nướng", "descriptions": [{ "size": null, "price": 42000, "optional": null, "description": null }] },
+        { "name": "Mây sữa", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Trà sữa việt quất", "descriptions": [{ "size": null, "price": 46000, "optional": null, "description": null }] },
+        { "name": "Trà sữa dâu tây", "descriptions": [{ "size": null, "price": 43000, "optional": null, "description": null }] },
+        { "name": "Trà sữa matcha", "descriptions": [{ "size": null, "price": 39000, "optional": null, "description": null }] },
+        { "name": "Trà sữa socola", "descriptions": [{ "size": null, "price": 39000, "optional": null, "description": null }] },
+        { "name": "Trà sữa trân châu đường đen", "descriptions": [{ "size": null, "price": 47000, "optional": null, "description": null }] },
+        { "name": "Sữa tươi trân châu đường đen", "descriptions": [{ "size": null, "price": 47000, "optional": null, "description": null }] },
+        { "name": "Matcha trân châu đường đen", "descriptions": [{ "size": null, "price": 47000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "TEA",
+      "items": [
+        { "name": "Trà thạch đào", "descriptions": [{ "size": null, "price": 46000, "optional": null, "description": null }] },
+        { "name": "Trà đào cam sả", "descriptions": [{ "size": null, "price": 47000, "optional": null, "description": null }] },
+        { "name": "Trà xoài kem cheese", "descriptions": [{ "size": null, "price": 46000, "optional": null, "description": null }] },
+        { "name": "Olong macchiato", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Trà việt quất", "descriptions": [{ "size": null, "price": 39000, "optional": null, "description": null }] },
+        { "name": "Trà dâu hoa hồng", "descriptions": [{ "size": null, "price": 39000, "optional": null, "description": null }] },
+        { "name": "Trà xoài sữa chua", "descriptions": [{ "size": null, "price": 48000, "optional": null, "description": null }] },
+        { "name": "Trà việt quất sữa chua", "descriptions": [{ "size": null, "price": 48000, "optional": null, "description": null }] },
+        { "name": "Trà dâu sữa chua", "descriptions": [{ "size": null, "price": 48000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "HOT DRINK",
+      "items": [
+        { "name": "Cacao nóng / đá", "descriptions": [{ "size": null, "price": 49000, "optional": null, "description": null }] },
+        { "name": "Trà đào cam quế", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Olong sữa nướng", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Matcha sữa", "descriptions": [{ "size": null, "price": 46000, "optional": null, "description": null }] },
+        { "name": "Trà hoa cúc", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Trà cung đình", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Trà hoa đường nâu", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] }
+      ]
+    }
+  ]
+}

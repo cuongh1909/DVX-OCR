@@ -1,0 +1,32 @@
+{
+  "categories": [
+    {
+      "name": "CÁC MÓN ẾCH",
+      "items": [
+        { "name": "Da ếch chiên giòn", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] },
+        { "name": "Tù và ếch xào măng", "descriptions": [{ "size": null, "price": 150000, "optional": null, "description": null }] },
+        { "name": "Tù và xào dưa", "descriptions": [{ "size": null, "price": 150000, "optional": null, "description": null }] },
+        { "name": "Sụn gà rang muối", "descriptions": [{ "size": null, "price": 150000, "optional": null, "description": null }] },
+        { "name": "Ếch rang muối", "descriptions": [{ "size": null, "price": 200000, "optional": null, "description": null }] },
+        { "name": "Ếch xào chua ngọt", "descriptions": [{ "size": null, "price": 200000, "optional": null, "description": null }] },
+        { "name": "Ếch chiên bơ", "descriptions": [{ "size": null, "price": 200000, "optional": null, "description": null }] },
+        { "name": "Ếch tẩm bột", "descriptions": [{ "size": null, "price": 200000, "optional": null, "description": null }] },
+        { "name": "Lườn ngỗng hun khói", "descriptions": [{ "size": null, "price": 100000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "CÁC MÓN KHÁC",
+      "items": [
+        { "name": "Đậu phụ", "descriptions": [{ "size": null, "price": 20000, "optional": null, "description": null }] },
+        { "name": "Nấm kim", "descriptions": [{ "size": null, "price": 30000, "optional": null, "description": null }] },
+        { "name": "Khoai môn", "descriptions": [{ "size": null, "price": 30000, "optional": null, "description": null }] },
+        { "name": "Phồng tôm", "descriptions": [{ "size": null, "price": 30000, "optional": null, "description": null }] },
+        { "name": "Khoai tây chiên", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Khoai lang chiên", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Ngô chiên", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Rau muống xào tỏi", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] },
+        { "name": "Măng xào lá lốt", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] }
+      ]
+    }
+  ]
+}

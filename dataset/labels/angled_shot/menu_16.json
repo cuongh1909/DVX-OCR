@@ -1,0 +1,55 @@
+{
+  "categories": [
+    {
+      "name": "BOTTLED DRINK",
+      "items": [
+        { "name": "Water", "descriptions": [{ "size": null, "price": 10000, "optional": null, "description": null }] },
+        { "name": "Coca/Coca Light/7UP", "descriptions": [{ "size": null, "price": 15000, "optional": null, "description": null }] },
+        { "name": "Soda", "descriptions": [{ "size": null, "price": 15000, "optional": null, "description": null }] },
+        { "name": "Hanoi Beer", "descriptions": [{ "size": null, "price": 25000, "optional": null, "description": null }] },
+        { "name": "Beer 1664 Blanc", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Craft Beer Jasmine IPA", "descriptions": [{ "size": null, "price": 85000, "optional": null, "description": null }] },
+        { "name": "Craft Beer Salted Lime", "descriptions": [{ "size": null, "price": 75000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "FRESH JUICE",
+      "items": [
+        { "name": "Lemonade", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Water Melon", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Orange", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Pineapple", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Apple", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "COFFEE",
+      "items": [
+        { "name": "Ice/Hot Milk Coffee", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Ice/Hot Black Coffee", "descriptions": [{ "size": null, "price": 35000, "optional": null, "description": null }] },
+        { "name": "Salted Coffee", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Vietnamese White Coffee", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Orange Coffee", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Americano", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Cappuccino", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Espresso", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "TEA & MIXERS",
+      "items": [
+        { "name": "Green Tea Honey Lemon", "descriptions": [{ "size": null, "price": 45000, "optional": null, "description": null }] },
+        { "name": "Lemon Soda", "descriptions": [{ "size": null, "price": 40000, "optional": null, "description": null }] },
+        { "name": "Peachy Mixer Tea", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] },
+        { "name": "Thai Tea Honey Lemon", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] }
+      ]
+    },
+    {
+      "name": "MATCHA LOVER",
+      "items": [
+        { "name": "Matcha Latte", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] },
+        { "name": "Matcha Coconut", "descriptions": [{ "size": null, "price": 50000, "optional": null, "description": null }] }
+      ]
+    }
+  ]
+}
