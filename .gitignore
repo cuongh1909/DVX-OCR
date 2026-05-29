@@ -1,0 +1,15 @@
+# Chỉ đẩy thư mục dataset lên Git — bỏ qua mọi thứ khác ở thư mục gốc
+/*
+
+!.gitignore
+!dataset/
+!dataset/**
+
+# Hệ thống / IDE (phòng khi tạo sau này)
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
